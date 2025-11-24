@@ -1,0 +1,51 @@
+Employee,Date,JobCode,Hours,HourlyRate,Notes
+Mike Johnson,11/1/2024,RES-001,8.5,25,Kitchen remodel - demo and prep
+Sarah Chen,11/1/2024,COM-045,10,28,Office buildout - framing
+Mike Johnson,11/1/2024,COM-047,2,25,Warehouse repair - emergency call
+Tom Rodriguez,11/2/2024,RES-002,7.5,30,Bathroom renovation - plumbing rough-in
+Sarah Chen,11/2/2024,COM-045,9,28,Office buildout - electrical rough-in
+Lisa Park,11/2/2024,COM-046,8,32,Restaurant HVAC - ductwork installation
+Mike Johnson,11/3/2024,RES-001,9,25,Kitchen remodel - cabinet installation
+Tom Rodriguez,11/3/2024,RES-002,10,30,Bathroom renovation - tile prep
+Sarah Chen,11/3/2024,COM-045,8.5,28,Office buildout - drywall
+Lisa Park,11/3/2024,COM-046,6,32,Restaurant HVAC - unit installation
+Mike Johnson,11/4/2024,RES-001,8,25,Kitchen remodel - countertop template
+Sarah Chen,11/4/2024,COM-045,9,28,Office buildout - mudding and taping
+Tom Rodriguez,11/4/2024,RES-002,8.5,30,Bathroom renovation - tile installation
+Lisa Park,11/4/2024,COM-046,10,32,Restaurant HVAC - connections and startup
+Mike Johnson,11/5/2024,COM-047,10,25,Warehouse repair - roof section replacement
+Sarah Chen,11/5/2024,COM-045,8,28,Office buildout - final walkthrough
+Tom Rodriguez,11/5/2024,RES-002,9,30,Bathroom renovation - fixture installation
+Lisa Park,11/5/2024,COM-046,7.5,32,Restaurant HVAC - testing and commissioning
+Mike Johnson,11/8/2024,RES-003,8,25,Deck construction - site prep
+Sarah Chen,11/8/2024,RES-003,8,28,Deck construction - footings
+Tom Rodriguez,11/8/2024,COM-048,9,30,Retail buildout - demolition
+Lisa Park,11/8/2024,COM-049,8,32,Medical office HVAC - assessment
+Mike Johnson,11/9/2024,RES-003,9.5,25,Deck construction - framing
+Sarah Chen,11/9/2024,RES-003,10,28,Deck construction - framing support
+Tom Rodriguez,11/9/2024,COM-048,8,30,Retail buildout - framing walls
+Lisa Park,11/9/2024,COM-049,9,32,Medical office HVAC - equipment delivery
+Mike Johnson,11/10/2024,RES-003,8,25,Deck construction - decking installation
+Sarah Chen,11/10/2024,COM-050,7,28,Restaurant renovation - kitchen layout
+Tom Rodriguez,11/10/2024,COM-048,10,30,Retail buildout - electrical rough-in
+Lisa Park,11/10/2024,COM-049,8.5,32,Medical office HVAC - installation begins
+Mike Johnson,11/11/2024,RES-003,8.5,25,Deck construction - railing installation
+Sarah Chen,11/11/2024,COM-050,9,28,Restaurant renovation - plumbing rough-in
+Tom Rodriguez,11/11/2024,COM-048,9.5,30,Retail buildout - plumbing rough-in
+Lisa Park,11/11/2024,COM-049,10,32,Medical office HVAC - ductwork
+Carlos Martinez,11/11/2024,RES-004,8,27,Basement finishing - framing partition walls
+Mike Johnson,11/12/2024,RES-003,7,25,Deck construction - final staining
+Sarah Chen,11/12/2024,COM-050,8,28,Restaurant renovation - gas line installation
+Tom Rodriguez,11/12/2024,COM-048,8,30,Retail buildout - HVAC rough-in
+Lisa Park,11/12/2024,COM-049,9,32,Medical office HVAC - final connections
+Carlos Martinez,11/12/2024,RES-004,9,27,Basement finishing - electrical rough-in
+Mike Johnson,11/15/2024,RES-004,8,25,Basement finishing - drywall hanging
+Sarah Chen,11/15/2024,COM-050,10,28,Restaurant renovation - equipment hookups
+Tom Rodriguez,11/15/2024,COM-048,9,30,Retail buildout - drywall installation
+Lisa Park,11/15/2024,COM-051,8,32,Office expansion HVAC - initial assessment
+Carlos Martinez,11/15/2024,RES-004,8.5,27,Basement finishing - insulation
+Mike Johnson,11/16/2024,RES-004,9,25,Basement finishing - mudding and taping
+Sarah Chen,11/16/2024,COM-050,9.5,28,Restaurant renovation - hood installation
+Tom Rodriguez,11/16/2024,COM-048,10,30,Retail buildout - mudding walls
+Lisa Park,11/16/2024,COM-051,9,32,Office expansion HVAC - equipment ordered
+Carlos Martinez,11/16/2024,RES-004,10,27,Basement finishing - second coat mudding
